@@ -1,0 +1,113 @@
+// CSS Variables - Eco-Futurism Theme
+// 全球气候变化探索平台设计系统
+
+:root {
+  // ========================
+  // 核心色 - 深海蓝
+  // ========================
+  --color-primary: #0A1628;
+  --color-primary-light: #162438;
+  --color-primary-dark: #050D17;
+
+  // ========================
+  // 强调色 - 极光青
+  // ========================
+  --color-accent: #00D4AA;
+  --color-accent-light: #00F5C4;
+  --color-accent-dim: #00A88A;
+
+  // ========================
+  // 语义色
+  // ========================
+  --color-danger: #FF6B6B;
+  --color-warning: #FFA502;
+  --color-info: #3498DB;
+  --color-success: #00D4AA;
+
+  // ========================
+  // 渐变
+  // ========================
+  --gradient-accent: linear-gradient(135deg, #00D4AA 0%, #00B894 100%);
+  --gradient-danger: linear-gradient(135deg, #FF6B6B 0%, #FF8E8E 100%);
+  --gradient-bg: linear-gradient(135deg, #0A1628 0%, #1A2A3A 50%, #0D1F30 100%);
+
+  // ========================
+  // 背景透明度
+  // ========================
+  --bg-overlay: rgba(10, 22, 40, 0.9);
+  --bg-card: rgba(22, 36, 56, 0.8);
+  --bg-glass: rgba(255, 255, 255, 0.05);
+
+  // ========================
+  // 边框
+  // ========================
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-accent: rgba(0, 212, 170, 0.3);
+
+  // ========================
+  // 字体
+  // ========================
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  // ========================
+  // 字号
+  // ========================
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+
+  // ========================
+  // 间距
+  // ========================
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  // ========================
+  // 圆角
+  // ========================
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  // ========================
+  // 动画时长
+  // ========================
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 1s;
+
+  // ========================
+  // 阴影
+  // ========================
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.02);
+  --shadow-glow: 0 0 30px rgba(0, 212, 170, 0.15);
+
+  // ========================
+  // 布局
+  // ========================
+  --navbar-height: 70px;
+  --container-max: 1440px;
+  --container-padding: 3.75rem;
+  --sidebar-width: 240px;
+}
